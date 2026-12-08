@@ -1,6 +1,6 @@
 # RigForge
 
-**Status: Beta** (17.1.21-beta) - Rigging and animation tools for [EffectCraft](https://effectcraft.org), ported from Duik.
+**Status: Beta** (17.1.21-beta) - Rigging and animation tools for EffectCraft, ported from Duik.
 
 RigForge brings Duik's rigging toolkit to EffectCraft 0.26.0+ as a dockable ScriptUI panel:
 bones, controllers, IK, constraints, automation, animation tools, libraries and a
