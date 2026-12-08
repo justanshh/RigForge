@@ -1,14 +1,23 @@
 # RigForge
 
-**Status: Beta** · Rigging and animation tools for [EffectCraft](https://effectcraft.org), ported from Duik.
+**Status: Beta** (17.1.21-beta) · Rigging and animation tools for [EffectCraft](https://effectcraft.org), ported from Duik.
 
 RigForge brings Duik's rigging toolkit to EffectCraft 0.26.0+ as a dockable ScriptUI panel:
 bones, controllers, IK, constraints, automation, animation tools, libraries and a
 Duik Angela-style interface.
 
+## Files
+
+```
+RigForge.jsx         the Duik engine panel (install this)
+RigForgeNative.jsx   independent lightweight panel (no Duik engine needed)
+README.md
+LICENSE
+```
+
 ## Install
 
-1. Copy `dist/RigForge.jsx` to
+1. Copy `RigForge.jsx` to
    `%APPDATA%\EffectCraft\Scripts\ScriptUI Panels\` (Windows),
    `~/Library/Application Support/EffectCraft/Scripts/ScriptUI Panels/` (macOS), or
    `~/.config/effectcraft/Scripts/ScriptUI Panels/` (Linux).
@@ -16,9 +25,8 @@ Duik Angela-style interface.
 2. Enable **Settings ▸ Scripting & Expressions ▸ Allow Scripts to Write Files and Access Network**.
 3. Open **Window ▸ RigForge.jsx**.
 
-`dist/RigForgeNative.jsx` is an independent, lightweight panel (controllers, bones,
-two-bone/one-layer IK, bone chains, wiggle/spring/loop/bake, animation copy/paste) that
-does not need the Duik engine.
+`RigForgeNative.jsx` is a standalone alternative: controllers, bones, two-bone/one-layer IK,
+bone chains, wiggle/spring/loop/bake and animation copy/paste, without the Duik engine.
 
 ## What is inside
 
@@ -33,30 +41,18 @@ does not need the Duik engine.
 | Camera rig, 2D camera | working (simplified) |
 | Cel animation | blocked (EffectCraft has no `ADBE Paint`) |
 
-See `docs/STATUS.md` for the detailed matrix.
+## Credits and copyright
 
-## Repository layout
+RigForge is a port of **Duik** by Nicolas Dufresne and contributors (RxLaboratory),
+and uses the DuESF, DuAEF, DuAE, DuGR, DuIO and DuSan frameworks from the Duik distribution.
 
-```
-dist/   installable panels (RigForge.jsx, RigForgeNative.jsx)
-src/    engine.jsx (patched Duik engine), compact-ui.jsx, build-panel.ps1
-docs/   STATUS.md, FFX-PLAN.md, controller-mapping.md
-```
+- Duik and the Duduf frameworks: Copyright (c) 2008-2026 Nicolas Dufresne and contributors, RxLaboratory - GPLv3.
+- RigForge port modifications and additions: Copyright (c) 2026 Ansh.
+- EffectCraft: by the ArtCraft project, MIT OR Apache-2.0. RigForge is not affiliated with or endorsed by ArtCraft.
 
-Build the panel:
+## License
 
-```powershell
-powershell -ExecutionPolicy Bypass -File src\build-panel.ps1            # build + syntax check
-powershell -ExecutionPolicy Bypass -File src\build-panel.ps1 -Install   # also install into EffectCraft
-```
-
-## Credits and license
-
-RigForge is a port of **Duik** by Nicolas Dufresne and contributors (RxLaboratory).
-It uses the DuESF, DuAEF, DuGR, DuIO and DuSan frameworks from the Duik distribution.
-EffectCraft is by the ArtCraft project.
-
-The project is licensed under the **GNU GPL v3** (see `LICENSE`), because it is derived
-from Duik. See `NOTICE.md` for the full copyright attribution.
+GNU General Public License v3 (see `LICENSE`), because the work is derived from Duik.
+There is no warranty.
 
 **Beta**: expect rough edges. Back up important projects.
