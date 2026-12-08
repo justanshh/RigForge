@@ -1,6 +1,6 @@
 # RigForge
 
-**Status: Beta** (17.1.21-beta) · Rigging and animation tools for [EffectCraft](https://effectcraft.org), ported from Duik.
+**Status: Beta** (17.1.21-beta) - Rigging and animation tools for [EffectCraft](https://effectcraft.org), ported from Duik.
 
 RigForge brings Duik's rigging toolkit to EffectCraft 0.26.0+ as a dockable ScriptUI panel:
 bones, controllers, IK, constraints, automation, animation tools, libraries and a
@@ -21,9 +21,9 @@ LICENSE
    `%APPDATA%\EffectCraft\Scripts\ScriptUI Panels\` (Windows),
    `~/Library/Application Support/EffectCraft/Scripts/ScriptUI Panels/` (macOS), or
    `~/.config/effectcraft/Scripts/ScriptUI Panels/` (Linux).
-   Or use **File ▸ Scripts ▸ Install ScriptUI Panel…** inside EffectCraft.
-2. Enable **Settings ▸ Scripting & Expressions ▸ Allow Scripts to Write Files and Access Network**.
-3. Open **Window ▸ RigForge.jsx**.
+   Or use **File > Scripts > Install ScriptUI Panel…** inside EffectCraft.
+2. Enable **Settings > Scripting & Expressions > Allow Scripts to Write Files and Access Network**.
+3. Open **Window > RigForge.jsx**.
 
 `RigForgeNative.jsx` is a standalone alternative: controllers, bones, two-bone/one-layer IK,
 bone chains, wiggle/spring/loop/bake and animation copy/paste, without the Duik engine.
