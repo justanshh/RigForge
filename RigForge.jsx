@@ -63604,6 +63604,11 @@ var rfPageStack = null;
 var rfCurrentPage = null;
 var rfMenuRows = {};
 
+// Project links (shown in Get help / About)
+var RF_REPO_URL = 'https://github.com/justanshh/RigForge';
+var RF_RELEASE_URL = RF_REPO_URL + '/releases/tag/v17.1.21-beta';
+var RF_ISSUES_URL = RF_REPO_URL + '/issues';
+
 // -------- Small helpers --------
 
 function rfStr( rfValue, rfDefault )
@@ -64589,6 +64594,7 @@ function rfBuildHelpPage()
     {
         var rfUrl = '';
         try { rfUrl = DuESF.bugReportURL; } catch ( eBug ) {}
+        if ( !rfUrl ) rfUrl = RF_ISSUES_URL;
         rfOpenURL( rfUrl, 'bug report' );
     } );
     rfAddRowButton( rfBar, 'About Duik', w16_oco, 'About this panel.', function () { rfShowPage( 'about' ); } );
@@ -64607,6 +64613,8 @@ function rfBuildAboutPage()
     rfBar.orientation = 'column';
     rfBar.alignment = [ 'fill', 'top' ];
     rfBar.spacing = 0;
+    rfAddRowButton( rfBar, 'GitHub repository', w16_file, 'Open the RigForge repository.', function () { rfOpenURL( RF_REPO_URL, 'repository' ); } );
+    rfAddRowButton( rfBar, 'Latest release', w16_download, 'Open the latest release.', function () { rfOpenURL( RF_RELEASE_URL, 'release' ); } );
     rfAddRowButton( rfBar, 'Back to menu', w16_home, 'Return to the main menu.', function () { rfShowPage( 'menu' ); } );
 }
 
